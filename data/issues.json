@@ -1,0 +1,16 @@
+[
+  {
+    "id": "2e4934cd-b6ef-426b-ad76-0cc00a1a0a1b",
+    "title": "issue 1",
+    "description": "this is a issue bruh",
+    "priority": "high",
+    "status": "open"
+  },
+  {
+    "id": "56e535f1-3c23-465b-b185-15dba045fc0b",
+    "title": "issue two ",
+    "description": "we dont know",
+    "priority": "medium",
+    "status": "open"
+  }
+]
